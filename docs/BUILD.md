@@ -13,6 +13,9 @@
 | `.\build.ps1 -RenderAll` | 运行以上测试，再逐条绘制雅思和专八的单词与卡片 |
 | `.\build.ps1 -Demo` | 用示例词条和模拟任务栏重新生成 README 动图、设置截图和安装页预览 |
 | `.\build.ps1 -Installer -Test` | 构建并测试程序，生成一键安装版 |
+| `.\tools\Start-Desktop.ps1` | 本地构建或更新后，交给 Windows 桌面启动 `dist\TinyLex.exe` |
+
+在开发工具的终端里启动拾词时，可使用上面的桌面启动脚本，避免开发工具更新时连同它启动的进程一起关闭。程序放在其他位置时，用 `.\tools\Start-Desktop.ps1 -Path 'D:\Apps\拾词.exe'` 指定路径。如果已有拾词实例运行，脚本会保留它的显示或隐藏状态。平时双击程序和 Windows 登录自启均无需此脚本。
 
 安装包使用 [Inno Setup 7](https://jrsoftware.org/inno-setup/downloads) 和随附的简体中文语言文件。脚本会查找 PATH 及常用安装目录中的 `ISCC.exe`。使用便携编译器时，可额外传入 `-IsccPath 'D:\Tools\Inno Setup 7\ISCC.exe'`。构建演示素材需要有桌面的 Windows 会话。只构建安装包时可直接使用仓库内的预览图。
 
