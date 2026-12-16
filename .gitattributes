@@ -1,0 +1,11 @@
+* text=auto
+*.cs text eol=crlf
+*.ps1 text eol=crlf
+*.iss text eol=crlf
+*.manifest text eol=crlf
+*.md text eol=lf
+*.txt -text whitespace=cr-at-eol
+*.ico binary
+*.gif binary
+*.png binary
+*.bmp binary

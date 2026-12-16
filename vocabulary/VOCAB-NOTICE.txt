@@ -1,0 +1,51 @@
+﻿拾词 1.3   ·   词库来源与说明
+
+英语四级 CET-4      4,543 条
+英语六级 CET-6      3,991 条
+雅思 IELTS             5,274 条
+英语专八 TEM-8   12,410 条
+
+每本独立记录学习位置，切换或重新打开程序时会接着上次的位置。各词库之间有重合，数量按每本内的英文词条去重统计，包含少量短语。
+
+词表由开源学习资料整理而成，供复习参考。考试范围请以实际考试大纲为准。
+整理时按卡片大小精简中文释义，合并相同拼写的词条，修正部分拼写、词性和释义，补充英文例句和搭配。
+
+词库来源
+KyleBing / english-vocabulary
+https://github.com/KyleBing/english-vocabulary
+快照 731240a848dca14e2cf17510f384312b788863c1
+full_line_jsonl/sentence/正序/四级.jsonl
+full_line_jsonl/sentence/正序/六级.jsonl
+full_line_jsonl/sentence/正序/雅思.jsonl
+full_line_jsonl/sentence/正序/专八.jsonl
+
+原词库许可
+
+BSD 3-Clause License
+
+Copyright (c) 2022-2026, KyleBing
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

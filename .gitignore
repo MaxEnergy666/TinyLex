@@ -1,0 +1,14 @@
+/build/
+/dist/
+*.user
+*.suo
+*.pdb
+.vs/
+.vscode/
+*.log
+*.new
+settings.txt
+mywords.tsv
+stars.tsv
+Thumbs.db
+Desktop.ini
